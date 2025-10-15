@@ -1,0 +1,13 @@
+{
+  "name": "ejecutar-puerto",
+  "version": "1.0.0",
+  "description": "Script para ejecutar los archivos .js.",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node 01-ejemplo-basico-promise.js && node 02-ejemplo-login-promise.js && node 03-ejemplo-encadenamiento-promise.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

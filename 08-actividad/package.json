@@ -1,0 +1,13 @@
+{
+  "name": "ejecutar-puerto",
+  "version": "1.0.0",
+  "description": "Script para ejecutar el archivo de JS.",
+  "main": "arrowFunctions.js",
+  "type": "module",
+  "scripts": {
+    "start": "node arrowFunctions.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

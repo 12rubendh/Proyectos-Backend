@@ -1,0 +1,13 @@
+{
+  "name": "ejecutar-puerto",
+  "version": "1.0.0",
+  "description": "Script para ejecutar el archivo de JS.",
+  "main": "destructuring.js",
+  "type": "module",
+  "scripts": {
+    "start": "node destructuring.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

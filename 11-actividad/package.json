@@ -1,0 +1,11 @@
+{
+  "name": "11-actividad",
+  "version": "0.0.1",
+  "description": "actividad11",
+  "main": "app.js",
+  "scripts": {
+    "test": "no se"
+  },
+  "author": "ruben",
+  "license": "ISC"
+}

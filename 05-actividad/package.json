@@ -1,0 +1,20 @@
+{
+  "name": "mi-proyecto-nodejs",
+  "version": "1.0.0",
+  "description": "Un proyecto de Node.js para practicar.",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "dev-env": "nodemon --env-file=.env app.js"
+  },
+  "author": "Tu Nombre",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2"
+  }
+}

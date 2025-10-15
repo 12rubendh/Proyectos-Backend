@@ -1,0 +1,14 @@
+{
+  "name": "node",
+  "version": "0.0.1",
+  "description": "proyectos node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "hola mundo"
+  },
+  "author": "ruben",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
