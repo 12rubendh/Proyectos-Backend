@@ -10,7 +10,7 @@ function showMessage(message) {
     console.log(message);
 }
 
-greet("Aaron", showMessage);
+greet("Ruben", showMessage);
 
 // Fase 2: Simulación de un login utilizando callbacks
 const user = {

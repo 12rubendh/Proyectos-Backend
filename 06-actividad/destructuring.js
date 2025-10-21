@@ -1,6 +1,6 @@
 const person = {
-    firstName: "Aaron",
-    lastName: "Cayeros",
+    firstName: "Ruben",
+    lastName: "Dominguez",
     age: 22,
 };
 
